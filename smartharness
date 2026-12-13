@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHarness</title>
+</head>
+<body>
+    <h1>SmartHarness</h1>
+    <p>Système embarqué de diagnostic des faisceaux électriques automobiles via bus CAN.</p>
+    <p>Documentation technique en préparation.</p>
+</body>
+</html>
